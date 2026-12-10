@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact &amp; Suggest a Food Spot &mdash; Recife Street Foods</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <!-- Skip link must be the first focusable element in the document -->
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand-block">
+        <a class="site-brand" href="index.html">Recife Street Foods</a>
+        <p class="site-tagline">Warm flavors from Recife's sidewalks, squares, and markets</p>
+      </div>
+
+      <nav aria-label="Main">
+        <ul class="nav-list">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html" aria-current="page">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content" class="site-main" tabindex="-1">
+    <section class="page-intro" aria-labelledby="contact-heading">
+      <div class="container narrow-container">
+        <p class="eyebrow">Questions &amp; Recommendations</p>
+        <h1 id="contact-heading">Suggest a Food Spot or Ask a Question</h1>
+        <p>
+          Planning a trip to Recife, looking for vegetarian or shellfish-free street
+          snacks, or want to recommend a favorite stall? Send a note using the form below.
+        </p>
+        <p class="form-notice">
+          This is a demo form for a class project. It does not send messages yet.
+        </p>
+        <p class="required-legend">
+          Fields marked with <span class="required-star" aria-hidden="true">*</span>
+          (required) must be filled in.
+        </p>
+
+        <!-- Note: This form is non-functional on purpose. The assignment uses plain HTML5 and CSS only, with no backend or JavaScript handler. method="get" avoids a server error on GitHub Pages. -->
+        <form class="contact-form" action="#" method="get">
+          <div class="form-group">
+            <label for="visitor-name">
+              Your name <span class="required-star" aria-hidden="true">*</span>
+            </label>
+            <input id="visitor-name" name="visitor-name" type="text" required autocomplete="name">
+          </div>
+
+          <div class="form-group">
+            <label for="visitor-email">
+              Email address <span class="required-star" aria-hidden="true">*</span>
+            </label>
+            <input id="visitor-email" name="visitor-email" type="email" required autocomplete="email">
+          </div>
+
+          <div class="form-group">
+            <label for="spot-name">Name of the food spot or stall</label>
+            <input id="spot-name" name="spot-name" type="text">
+          </div>
+
+          <div class="form-group">
+            <label for="neighborhood-focus">Recife area or topic</label>
+            <select id="neighborhood-focus" name="neighborhood-focus">
+              <option value="">Choose a topic (optional)</option>
+              <option value="recife-antigo">Recife Antigo &amp; waterfront</option>
+              <option value="boa-viagem">Boa Viagem &amp; coastal stalls</option>
+              <option value="casa-forte">Casa Forte &amp; neighborhood squares</option>
+              <option value="dietary-tips">Dietary needs &amp; ingredient questions</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="visitor-message">
+              Your question or recommendation <span class="required-star" aria-hidden="true">*</span>
+            </label>
+            <textarea id="visitor-message" name="visitor-message" rows="5" required></textarea>
+          </div>
+
+          <button type="submit" class="btn-primary">Send message</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p><strong>Recife Street Foods</strong> &mdash; Student web design project exploring Recife's street food scene.</p>
+      <p class="footer-note">Content written for educational purposes to help travelers navigate local snacks.</p>
+    </div>
+  </footer>
+</body>
+</html>
